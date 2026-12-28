@@ -1,6 +1,6 @@
-const CPP = require("tree-sitter-cpp/grammar")
+import CPP from "tree-sitter-cpp/grammar.js";
 
-module.exports = grammar(CPP, {
+export default grammar(CPP, {
     name: 'cuda',
 
     rules: {
